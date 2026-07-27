@@ -14,7 +14,8 @@ instructions.
 - Git
 - GitHub Copilot CLI with an active Copilot subscription
 
-Install the Copilot CLI with npm if it is not already available:
+Install the Copilot CLI with npm and Node.js 22+ if it is not already
+available:
 
 ```bash
 npm install -g @github/copilot
