@@ -55,3 +55,5 @@ Make sure the data sources are running (`bash scripts/run_datasources.sh`)
 
 ## Clean up
 Very important: It is crucial to tidy up. Let's keep the solution clean and ready for a new development cycle.
+
+Dont remove anything from the `output/` folder, but do remove any other files you created in the repo.
